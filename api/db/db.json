@@ -1,0 +1,15 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Uno",
+      "content": "Contenido"
+    },
+    {
+      "id": 2,
+      "title": "Dos editado",
+      "content": "Más contenido."
+    }
+  ],
+  "users": []
+}
